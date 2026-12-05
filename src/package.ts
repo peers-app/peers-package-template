@@ -5,8 +5,8 @@ import { Items } from "./data/items";
 import { addItemTool } from "./tools/add-item.tool";
 
 /**
- * The package's contract: the tables and tools its screen, assistants, and other packages can
- * use. The screen reaches it through `ui/client.ts`.
+ * The package's contract: the tables and tools its screen, agents such as Operator, and other
+ * packages can use. The screen reaches it through `ui/client.ts`.
  */
 export const AppContract = defineContract({
   contractId,
